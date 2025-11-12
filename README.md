@@ -54,11 +54,17 @@ npm run dev
 
 focusos/
 ├── src/
+
 │ ├── components/ # Reusable components (Sidebar, TimerWidget, etc.)
+
 │ ├── pages/ # Views (Dashboard, Projects, Calendar, Reports)
+
 │ ├── context/ # App-wide contexts (Auth, Task, Timer)
+
 │ ├── utils/ # Helper functions
+
 │ ├── App.jsx # Main app structure
+
 │ └── main.jsx # Entry point
 
 ## 🧩 Roadmap
@@ -92,12 +98,12 @@ If you'd like to suggest an enhancement or report a bug:
    ```
 3. **Commit your changes**
 
-```bash
-git commit -m "Add new feature"
-```
+   ```bash
+   git commit -m "Add new feature"
+   ```
 
 4. **Push to your branch**
 
-```bash
-git push origin feature-name
-```
+   ```bash
+   git push origin feature-name
+   ```
